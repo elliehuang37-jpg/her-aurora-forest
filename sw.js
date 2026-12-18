@@ -1,6 +1,6 @@
 /* Her Aurora service worker — generated */
-const CACHE = 'her-aurora-shell-2db5691937';
-const SHELL = ["./","./assets/index-CgL4aLfh.js","./assets/index-DJ1_jwWn.css","./index.html","./manifest.webmanifest","./generated/lineup-v2.webp","./generated/lumi.webp","./generated/momo.webp","./generated/nono.webp","./generated/coco.webp","./generated/icon-192.png","./generated/icon-512.png","./generated/icon-maskable-512.png","./generated/apple-touch-icon.png"];
+const CACHE = 'her-aurora-shell-f585b1432d';
+const SHELL = ["./","./assets/index-DjBGzbEL.js","./assets/index-BLfd0qY-.css","./index.html","./manifest.webmanifest","./generated/plush/hero-group.webp","./generated/plush/iceberg-group.webp","./generated/plush/avatar-lumi.webp","./generated/plush/banner-lumi.webp","./generated/plush/avatar-momo.webp","./generated/plush/banner-momo.webp","./generated/plush/avatar-nono.webp","./generated/plush/banner-nono.webp","./generated/plush/avatar-coco.webp","./generated/plush/banner-coco.webp","./generated/icon-192.png","./generated/icon-512.png","./generated/icon-maskable-512.png","./generated/apple-touch-icon.png","./legal/legal.css","./legal/privacy.html","./legal/support.html","./legal/licenses.html"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)));
 });

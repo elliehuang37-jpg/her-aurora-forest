@@ -1,0 +1,12 @@
+:root { --bg:#F6F7EF; --surface:#FFFEF9; --ink:#35483D; --soft:#5E6F60; --primary:#46664E; --line:#DCE5D7; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+h1 { font-size:1.6rem; margin:0 0 4px; }
+h2 { font-size:1.15rem; margin:28px 0 8px; color:var(--primary); }
+.meta { color:var(--soft); font-size:.9rem; margin:0 0 24px; }
+section { background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:4px 20px 16px; margin:16px 0; }
+a { color:var(--primary); }
+li { margin:4px 0; }
+nav { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:24px; }
+pre { white-space: pre-wrap; font-size: .8rem; background: var(--bg); padding: 12px; border-radius: 12px; overflow-wrap: anywhere; }

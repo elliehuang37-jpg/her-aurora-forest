@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-18T03:49:11.090Z",
+  "sources": {
+    "coco-iceberg.webp": "13a9b6864da49212ed3dc1f6fcab95617d42ca8614154d8df1bc0c37af27909f",
+    "group-iceberg.webp": "214b4826ae2abcccf2c5571a0d20aa56f58e4983398c431ce7e63fd96a71926e",
+    "lumi-iceberg.webp": "beb743fdf6267efbd77742b8bc7060413676f698f09f9457a22b56f5d13b7633",
+    "momo-iceberg.webp": "512aee63d8bf1616c771357bd1a5366913d3217b4b0a8bad8147d849008fc50b",
+    "nono-iceberg.webp": "3de1a9eb6b6a3619541a207acc663f4db6d15ec98601d91f54be4b4490000a47"
+  },
+  "note": "僅裁切、縮放、轉 webp；未重繪或調色。來源：assets/plush-v3（Ellie 提供的毛絨質感版）。"
+}
